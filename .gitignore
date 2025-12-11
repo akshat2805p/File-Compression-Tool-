@@ -1,41 +1,16 @@
-# Prerequisites
-*.d
-
-# Compiled Object files
-*.slo
-*.lo
+# Binaries
+*.exe
 *.o
 *.obj
+*.bin
+compressor
 
-# Precompiled Headers
-*.gch
-*.pch
+# Test Output
+decoded.txt
+decoded_output.txt
+output.txt
+test*.txt
+compressed*.bin
 
-# Linker files
-*.ilk
-
-# Debugger Files
-*.pdb
-
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
-
-# Executables
-*.exe
-*.out
-*.app
-
-# debug information files
-*.dwo
+# VS Code
+.vscode/

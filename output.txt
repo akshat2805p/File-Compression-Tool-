@@ -1,0 +1,3 @@
+Hello Huffman!
+This is a test file.
+1234567890
